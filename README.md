@@ -19,6 +19,7 @@ This application collects cabinet dimensions, sends them to a backend API, and d
 - Vite
 - TypeScript
 - Babylon.js
+
 ## What the UI Does
 
 The frontend:
@@ -134,15 +135,16 @@ The same data drives:
 
 This keeps everything consistent.
 
-Related Repository
+## Related Repository
 
 Backend API repository:
 https://github.com/adelinegayle/cabinet-configurator-api
 
-Future Improvements
-live recalculation on input change
-drag-based resizing
-multiple cabinet support
-material selection
-pricing calculation
-enhanced 3D interaction
+## Future Improvements
+
+- live recalculation on input change
+- drag-based resizing
+- multiple cabinet support
+- material selection
+- pricing calculation
+- enhanced 3D interaction
